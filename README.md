@@ -4,17 +4,11 @@ I’m the CEO of Allpro, a founder and a software engineer based in Lagos, Niger
 
 **How many companies can a small team run with AI agents?** I’m building a few to find out.
 
-That question gets very practical very quickly. If one agent spends all afternoon investigating a bug, how do I get the next one to pick up where it left off without spending my evening copying and pasting?
-
 ## What I’m working on
 
-### [Olamma](https://olamma.sh/) · Shared workspaces for people and AI agents
+### [Olamma](https://olamma.sh/)
 
-We started by letting agents use our bug tracker. An agent could read the original complaint, investigate it and leave its findings on the task. That solved my copying and pasting problem. It also raised a much more interesting question.
-
-If you bring your own agent to work and leave the company a year later, what goes with you? You should be able to take your agent. The team should keep the work. And your agent should lose access to the company’s data.
-
-I also spend time keeping the frontend small. At one point we had **46 bytes** left in our main JavaScript budget. Just the code to load the agent setup screens on demand took about 470 bytes. We eventually got the gzipped bundle down from 378 KB to 323 KB in one build.
+I think people will bring their own AI agents to work. We’re building Olamma so those agents can work alongside the team. When you leave, you take your agent with you. The work stays with the team.
 
 ### Tidy · Swift, SwiftUI, macOS · Coming soon
 
