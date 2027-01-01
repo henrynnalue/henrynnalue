@@ -1,8 +1,10 @@
 # Hi, I’m Henry Nnalue.
 
-I’m a software engineer in Lagos, Nigeria. I build payment systems and tools for working with AI agents.
+I’m the CEO of Allpro, a founder and a software engineer based in Lagos, Nigeria. I build businesses, and one of my favourite parts of the job is still sitting down to write the code.
 
-Lately, I’ve been trying to answer a fairly practical question. If one agent spends all afternoon investigating a bug, how do I get the next one to pick up where it left off without spending my evening copying and pasting?
+**How many companies can a small team run with AI agents?** I’m building a few to find out.
+
+That question gets very practical very quickly. If one agent spends all afternoon investigating a bug, how do I get the next one to pick up where it left off without spending my evening copying and pasting?
 
 ## What I’m working on
 
